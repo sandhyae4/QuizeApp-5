@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AI Quiz Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="container" id="loginPage">
+<h2>Login</h2>
+<input type="text" id="username" placeholder="Enter Username">
+<button onclick="login()">Login</button>
+</div>
+
+<!-- INSTRUCTIONS -->
+<div class="container hidden" id="instructionPage">
+<h2>Instructions</h2>
+<p>• Each domain contains 15 questions.</p>
+<p>• Each question has 10 seconds timer.</p>
+<p>• Select only one option.</p>
+<p>• Answers will be shown after quiz completion.</p>
+<button onclick="startSelection()">Start Quiz</button>
+</div>
+
+<!-- DOMAIN -->
+<div class="container hidden" id="domainPage">
+<h2>Select Domain</h2>
+<select id="domain">
+<option value="java">Java</option>
+<option value="python">Python</option>
+<option value="fullstack">Fullstack</option>
+</select>
+<button onclick="startQuiz()">Begin</button>
+</div>
+
+<!-- QUIZ -->
+<div class="container hidden" id="quizPage">
+<h3 id="timer"></h3>
+<h3 id="question"></h3>
+<div id="options"></div>
+<button onclick="submitAnswer()">Next</button>
+</div>
+
+<!-- RESULT -->
+<div class="container hidden" id="resultPage">
+<h2>Quiz Completed</h2>
+<h3 id="score"></h3>
+<div id="review"></div>
+<h3>Leaderboard</h3>
+<div id="leaderboard"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
